@@ -8,6 +8,6 @@ Investigamos sobre las bases de datos relacionales y no relacionales . Decidimos
 Bitacora 11/9
 Investigamos sobre AWS Green Grass  y la configuracion del entorno del rpi con Iot Core. Necesitariamos una rpi, cable hdmi , una sd de 8 gb en adelante , el sensor dht11 .
 
-Tomamos como referencia el ejemplo de que nos dio de la clase python+docker , y añadimos un bootstrap .
+Tomamos como referencia el ejemplo de que nos dio de la clase python+docker y modificamos la base de datos para crear valores aleatorios del sensor de temperatura y que se muestren en la pantalla.
 
 

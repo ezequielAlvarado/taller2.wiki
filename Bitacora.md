@@ -11,7 +11,7 @@ Utiliza una corriente de operacion de 0,3 mA(midiendo) y en (stand by)60 uA. Su 
 
 Investigamos sobre AWS Green Grass  y la configuracion del entorno del rpi con Iot Core. Necesitariamos una rpi, cable hdmi , una sd de 8 gb en adelante .
 
-Tomamos como referencia el ejemplo de que nos dio de la clase python+docker y modificamos la base de datos para crear valores aleatorios del sensor de temperatura y que se muestren en la pantalla.
+Tomamos como referencia el ejemplo de que nos dio de la clase python+docker.
 
 Nuestro orden de prioridad en el trabajo sera primero hacer toda la parte del servidor web y con su respectiva interface web y despues tratar de hacer en paralelo la parte de la instalacion del greengrass en la rpi.
 
